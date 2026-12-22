@@ -1,0 +1,35 @@
+Package: dev.catanna.cockpit
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: CatAnnaDev
+Depends: firmware (>= 15.0)
+Filename: debs/dev.catanna.cockpit_0.1.0_iphoneos-arm64.deb
+Size: 295944
+MD5sum: 2b12739dcf1feff60be8c7ce5fe928cb
+SHA1: 4f8d6fab2f7d488f79e6c1baa20b814cf50a3137
+SHA256: 8f866e75fb5822a6099174b31ff54dd4fb8d65edadb9a288b989abe6204c0f68
+Section: Utilities
+Description: Your Mac control panel, on the iPhone over USB: live gauges, media, shortcuts and macros, driven by a small on-device daemon.
+Author: CatAnnaDev
+Depiction: https://catannadev.github.io/meowper-repo/
+Icon: https://catannadev.github.io/meowper-repo/assets/cockpit.png
+Name: Cockpit
+
+Package: dev.catanna.meowper
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: CatAnnaDev
+Depends: firmware (>= 15.0)
+Filename: debs/dev.catanna.meowper_0.1.0_iphoneos-arm64.deb
+Size: 1779940
+MD5sum: 6be23acbbbdb481d9651d212998eeca0
+SHA1: 3779489460f99dd0f3b7156845e53025407e30a5
+SHA256: 3bcd1265a489e4bf807762db65cd9a990bde01b3cd33e259ce8ef3e42b8e8f13
+Section: Utilities
+Description: A Flipper-Zero-style toolbox for a jailbroken iPhone. Wi-Fi, Bluetooth, NFC, cellular, sensors, USB, the SoC and its buses, plus a terminal, with every tool a small Rust program.
+Author: CatAnnaDev
+Depiction: https://catannadev.github.io/meowper-repo/
+Icon: https://catannadev.github.io/meowper-repo/assets/meowper.png
+Name: Meowper Zero
+Sileodepiction: https://catannadev.github.io/meowper-repo/depictions/meowper.json
+

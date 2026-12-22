@@ -1,0 +1,16 @@
+Origin: Meowper Zero Repo
+Label: Meowper Zero Repo
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Cockpit and Meowper Zero, by CatAnnaDev
+MD5Sum:
+ 76cc58882b861408848f3a0498d0ba60 1483 Packages
+ 61a8bb2243f370473fcb7d6aa9bf8973 727 Packages.gz
+ 74686aaf6c0ee1dabb0bdc421ae52cfc 804 Packages.xz
+SHA256:
+ 35049cb66a6945248dde05e9acd27027dc03e4064204138e659e310469de137b 1483 Packages
+ 4a8a3247dfd9184d3a9c90878d07346d2772af51ea4a489e8765b7679befe9d9 727 Packages.gz
+ 451a08d1823d95e2c670d49e32bae24db71b8fabe79fff288ca70908ab6c0902 804 Packages.xz

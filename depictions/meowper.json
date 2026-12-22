@@ -1,0 +1,20 @@
+{
+  "minVersion": "0.1",
+  "class": "DepictionTabView",
+  "tintColor": "#FFB02E",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        { "class": "DepictionHeaderView", "title": "Meowper Zero" },
+        { "class": "DepictionSubheaderView", "title": "A toolbox for a jailbroken iPhone" },
+        { "class": "DepictionMarkdownView", "markdown": "Every tool is a small Rust program: Wi-Fi, Bluetooth, raw NFC, cellular, sensors, USB, the SoC and its buses, the Secure Enclave, and a terminal. Twenty-two extensions ship with the app." },
+        { "class": "DepictionSpacerView", "spacing": 8 },
+        { "class": "DepictionTableTextView", "title": "Developer", "text": "CatAnnaDev" },
+        { "class": "DepictionTableTextView", "title": "Version", "text": "0.1.0" },
+        { "class": "DepictionTableTextView", "title": "Requires", "text": "iOS 15 and up, rootless" }
+      ]
+    }
+  ]
+}

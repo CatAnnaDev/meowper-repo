@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meowper Zero Repo</title>
+<style>
+  :root { --bg:#0d0f16; --card:#161a26; --line:#232838; --ink:#f2f3f7; --dim:#9aa2b8; --accent:#ffb02e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Segoe UI,Roboto,sans-serif;
+         background:radial-gradient(1200px 600px at 50% -10%,#1a1f30,#0d0f16 60%); color:var(--ink); -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:64px 22px 80px; }
+  header { text-align:center; margin-bottom:40px; }
+  .mark { width:92px; height:92px; border-radius:22px; display:block; margin:0 auto 20px; box-shadow:0 14px 40px rgba(0,0,0,.5); }
+  h1 { font-size:34px; margin:0 0 8px; letter-spacing:-.02em; }
+  .sub { color:var(--dim); font-size:16px; margin:0; }
+  .cta { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:34px 0 10px; }
+  .btn { text-decoration:none; font-weight:600; font-size:15px; padding:13px 20px; border-radius:13px; border:1px solid var(--line); color:var(--ink); background:var(--card); transition:transform .12s ease,border-color .12s; }
+  .btn:hover { transform:translateY(-1px); border-color:#39405a; }
+  .btn.primary { background:var(--accent); color:#1a1205; border-color:transparent; }
+  .url { text-align:center; margin:18px 0 0; }
+  .url code { background:var(--card); border:1px solid var(--line); padding:9px 14px; border-radius:10px; color:var(--accent); font-size:14px; user-select:all; }
+  .grid { display:grid; gap:16px; margin-top:44px; }
+  .pkg { display:flex; gap:16px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; }
+  .pkg img { width:60px; height:60px; border-radius:14px; flex:0 0 auto; }
+  .pkg h3 { margin:0 0 4px; font-size:18px; }
+  .pkg p { margin:0; color:var(--dim); font-size:14px; line-height:1.45; }
+  .ver { margin-left:auto; color:var(--dim); font-size:13px; flex:0 0 auto; align-self:flex-start; }
+  footer { text-align:center; color:var(--dim); font-size:13px; margin-top:46px; }
+  footer a { color:var(--dim); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mark" src="CydiaIcon.png" alt="">
+    <h1>Meowper Zero Repo</h1>
+    <p class="sub">Cockpit and Meowper Zero, for jailbroken iOS 15+ (rootless)</p>
+    <div class="cta">
+      <a class="btn primary" href="sileo://source/https://catannadev.github.io/meowper-repo/">Add to Sileo</a>
+      <a class="btn" href="zbra://sources/add/https://catannadev.github.io/meowper-repo/">Add to Zebra</a>
+    </div>
+    <p class="url"><code>https://catannadev.github.io/meowper-repo/</code></p>
+  </header>
+
+  <div class="grid">
+    <div class="pkg">
+      <img src="assets/meowper.png" alt="">
+      <div>
+        <h3>Meowper Zero</h3>
+        <p>A Flipper-Zero-style toolbox. Wi-Fi, Bluetooth, raw NFC, cellular, sensors, USB, the SoC and its buses, the Secure Enclave, a terminal &mdash; every tool a small Rust program.</p>
+      </div>
+      <span class="ver">0.1.0</span>
+    </div>
+    <div class="pkg">
+      <img src="assets/cockpit.png" alt="">
+      <div>
+        <h3>Cockpit</h3>
+        <p>Your Mac control panel on the iPhone over USB: live gauges, media, shortcuts and macros, driven by a small on-device daemon.</p>
+      </div>
+      <span class="ver">0.1.0</span>
+    </div>
+  </div>
+
+  <footer>Built for A10 and up &middot; by CatAnnaDev</footer>
+</div>
+</body>
+</html>
